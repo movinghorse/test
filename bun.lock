@@ -4,7 +4,7 @@
     "": {
       "name": "test",
       "dependencies": {
-        "figlet": "^1.8.0",
+        "figlet": "^1.11.3",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -16,20 +16,22 @@
     },
   },
   "packages": {
-    "@types/bun": ["@types/bun@1.1.17", "http://registry.m.jd.com/@types/bun/download/@types/bun-1.1.17.tgz", { "dependencies": { "bun-types": "1.1.44" } }, ""],
+    "@types/bun": ["@types/bun@1.1.17", "https://registry.npmjs.org/@types/bun/-/bun-1.1.17.tgz", { "dependencies": { "bun-types": "1.1.44" } }, ""],
 
-    "@types/figlet": ["@types/figlet@1.7.0", "http://registry.m.jd.com/@types/figlet/download/@types/figlet-1.7.0.tgz", {}, "sha1-87xOR+vrrMkyIyEbthJFvHJZglQ="],
+    "@types/figlet": ["@types/figlet@1.7.0", "https://registry.npmjs.org/@types/figlet/-/figlet-1.7.0.tgz", {}, "sha1-87xOR+vrrMkyIyEbthJFvHJZglQ="],
 
-    "@types/node": ["@types/node@20.12.14", "http://registry.m.jd.com/@types/node/download/@types/node-20.12.14.tgz", { "dependencies": { "undici-types": "~5.26.4" } }, ""],
+    "@types/node": ["@types/node@20.12.14", "https://registry.npmjs.org/@types/node/-/node-20.12.14.tgz", { "dependencies": { "undici-types": "~5.26.4" } }, ""],
 
-    "@types/ws": ["@types/ws@8.5.14", "http://registry.m.jd.com/@types/ws/download/@types/ws-8.5.14.tgz", { "dependencies": { "@types/node": "*" } }, ""],
+    "@types/ws": ["@types/ws@8.5.14", "https://registry.npmjs.org/@types/ws/-/ws-8.5.14.tgz", { "dependencies": { "@types/node": "*" } }, ""],
 
-    "bun-types": ["bun-types@1.1.44", "http://registry.m.jd.com/bun-types/download/bun-types-1.1.44.tgz", { "dependencies": { "@types/node": "~20.12.8", "@types/ws": "~8.5.10" } }, ""],
+    "bun-types": ["bun-types@1.1.44", "https://registry.npmjs.org/bun-types/-/bun-types-1.1.44.tgz", { "dependencies": { "@types/node": "~20.12.8", "@types/ws": "~8.5.10" } }, ""],
 
-    "figlet": ["figlet@1.8.0", "http://registry.m.jd.com/figlet/download/figlet-1.8.0.tgz", { "bin": { "figlet": "bin/index.js" } }, ""],
+    "commander": ["commander@14.0.3","https://registry.npmjs.org/commander/-/commander-14.0.3.tgz",{},"sha512-H+y0Jo/T1RZ9qPP4Eh1pkcQcLRglraJaSLoyOtHxu6AapkjWVCy2Sit1QQ4x3Dng8qDlSsZEet7g5Pq06MvTgw=="],
 
-    "typescript": ["typescript@5.8.2", "http://registry.m.jd.com/typescript/download/typescript-5.8.2.tgz", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, ""],
+    "figlet": ["figlet@1.11.3","https://registry.npmjs.org/figlet/-/figlet-1.11.3.tgz",{"dependencies":{"commander":"^14.0.0"},"bin":{"figlet":"bin/index.js"}},"sha512-7+OS4S6VjQXI2XRvfZlOdHhItd25lI0NgrR1j5UHfuyZfmMh44v65tMQUlb2bSriYGPCHAtGhuY5u23vqelvmg=="],
 
-    "undici-types": ["undici-types@5.26.5", "http://registry.m.jd.com/undici-types/download/undici-types-5.26.5.tgz", {}, ""],
+    "typescript": ["typescript@5.8.2", "https://registry.npmjs.org/typescript/-/typescript-5.8.2.tgz", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, ""],
+
+    "undici-types": ["undici-types@5.26.5", "https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz", {}, ""],
   }
 }
